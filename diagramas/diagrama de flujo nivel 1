@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="k8L3eY0CfHyxYfdqbX7C">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="usuarios&lt;div&gt;datos&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="70" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="controles&lt;div&gt;(computador)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-3" edge="1" parent="1" source="Ou_V_j1KdqX18S8w01jc-2" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.088;entryY=0.775;entryDx=0;entryDy=0;entryPerimeter=0;" target="Ou_V_j1KdqX18S8w01jc-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="550" y="340" as="sourcePoint" />
+            <mxPoint x="300" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-4" edge="1" parent="1" source="Ou_V_j1KdqX18S8w01jc-1" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" target="Ou_V_j1KdqX18S8w01jc-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="550" y="340" as="sourcePoint" />
+            <mxPoint x="290" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Iniciar&lt;/div&gt;&lt;div&gt;sesión&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="140" x="260" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=25;" value="ingresar datos" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=-25;" value="ingresar" vertex="1">
+          <mxGeometry height="30" width="60" x="210" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="interfaz juego" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-9" edge="1" parent="1" source="Ou_V_j1KdqX18S8w01jc-5" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ou_V_j1KdqX18S8w01jc-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="550" y="340" as="sourcePoint" />
+            <mxPoint x="600" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="interactuar con el juego" vertex="1">
+          <mxGeometry height="30" width="60" x="414" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-11" edge="1" parent="1" source="Ou_V_j1KdqX18S8w01jc-8" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="550" y="330" as="sourcePoint" />
+            <mxPoint x="550" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;tienda&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="110" x="500" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="dentro del juego" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-15" edge="1" parent="1" source="Ou_V_j1KdqX18S8w01jc-13" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="Ou_V_j1KdqX18S8w01jc-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="630" y="210" as="sourcePoint" />
+            <mxPoint x="555" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="comprar objetos" vertex="1">
+          <mxGeometry height="60" width="120" x="750" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-18" edge="1" parent="1" source="Ou_V_j1KdqX18S8w01jc-8" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="740" y="110" as="sourcePoint" />
+            <mxPoint x="680" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-19" edge="1" parent="1" source="Ou_V_j1KdqX18S8w01jc-8" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="740" y="110" as="sourcePoint" />
+            <mxPoint x="680" y="372" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=30;" value="dentro del juego" vertex="1">
+          <mxGeometry height="30" width="60" x="600" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=-30;" value="dentro del juego" vertex="1">
+          <mxGeometry height="30" width="60" x="600" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;aceptar misiones&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="680" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-24" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;interactuar con el mapa&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="680" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-26" edge="1" parent="1" source="Ou_V_j1KdqX18S8w01jc-23" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="210" as="sourcePoint" />
+            <mxPoint x="830" y="225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="realizar misiones" vertex="1">
+          <mxGeometry height="30" width="60" x="760" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-28" edge="1" parent="1" source="Ou_V_j1KdqX18S8w01jc-24" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="760" y="380" as="sourcePoint" />
+            <mxPoint x="720" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="registro de los movimientos" vertex="1">
+          <mxGeometry height="30" width="60" x="730" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="movimientos" vertex="1">
+          <mxGeometry height="60" width="120" x="660" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="Ou_V_j1KdqX18S8w01jc-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="puntuacion" vertex="1">
+          <mxGeometry height="60" width="120" x="827" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="0n4_krPzmLHgGev6VmiH-1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="900" y="190" as="sourcePoint" />
+            <mxPoint x="870" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0n4_krPzmLHgGev6VmiH-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="usar puntos" vertex="1">
+          <mxGeometry height="30" width="60" x="900" y="110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
